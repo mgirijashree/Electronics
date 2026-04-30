@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Google Fonts CDN-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--Bootstrap Icons-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!--  Tailwind CSS  -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!--Style CSS-->
+    <link rel="stylesheet" href="./Assets/style.css">
+
+    <title>Electronics Website</title>
+</head>
+
+<body>
+
+    <!--Top Bar-->
+    <div
+        class="bg-[#1796A5] text-white text-[10px] md:text-xs text-center py-2 px-2 overflow-hidden uppercase font-medium">
+        <span>Summer sale is back: get up to 40% discount on headphones!</span>
+    </div>
+
+    <!--NAV Bar-->
+    <div class="py-3 px-4 md:px-10 flex items-center justify-between border-b tracking-wider bg-white">
+
+        <a href="index.html">
+            <div class="flex items-center">
+                <img src="./Assets/images/logo.png" class="ml-10 w-10 aspect-square md:w-12 h-auto" alt="logo">
+            </div>
+        </a>
+
+        <nav class="hidden md:flex gap-8 uppercase font-bold text-sm">
+            <a href="./categories.html" class="hover:text-[#1796A5]">Categories</a>
+            <a href="./Aboutus.html" class="hover:text-[#1796A5] transition-colors">About Us</a>
+        </nav>
+
+        <div class="flex items-center gap-2 md:gap-4">
+
+            <div class="relative hidden sm:block">
+                <input type="text" placeholder="Search..."
+                    class="w-32 lg:w-40 text-black py-1.5 px-3 border-2 border-[#1796A5] rounded-full text-sm focus:outline-none">
+                <button class="absolute right-2 top-1.5">
+                    <i class="bi bi-search text-[#1796A5]"></i>
+                </button>
+            </div>
+
+            <a href="cart.html">
+                <i class="bi bi-cart3 text-xl md:text-2xl hover:text-[#1796A5]"></i>
+            </a>
+
+            <i class="bi bi-person text-xl md:text-2xl cursor-pointer hover:text-[#1796A5] mr-10"></i>
+        </div>
+    </div>
+
+
+    <section class=" w-[90%] max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+   <h1 class="text-white py-3 text-lg md:text-2xl lg:text-3xl bg-[#1796A5] m-10 font-bold px-4 leading-tight">
+    Delivery Terms and Conditioins</h1>
+
+
+    <h3 class="font-bold py-4  ">1. Delivery Services</h3>
+   <p class="font-bold leading-relaxed  ">
+        We offer delivery services for all orders made on our website. Our delivery service options include</p>
+    <ul class=" list-disc   space-y-2 font-bold">
+        <li>Doorstep delivery: This is our standard delivery service for our customers in Male’ and Hulhumale We
+            normally deliver within same day</li>
+        <li>Boat delivery: We deliver to boats and ferries for our customers who are based in the islands</li>
+        <li>Resort delivery: This option is for our customers from the resorts. We arrange delivery to resort
+            speedboats, supply boats & Male’ office</li>
+        <li>Call for delivery: This is for those customers who are not sure where they will be during our delivery
+            times, we will deliver to your location after giving you a call.</li>
+    </ul>
+
+
+
+
+    <h3 class="font-bold py-4  ">2. Delivery Charges</h3>
+    <p class="font-bold leading-relaxed  ">We offer free deliveries for all orders above 500rf, while deliveries
+        below this amount can incur a
+        delivery fee.<br>
+        We reserve the right to include any charges (if any) for the deliveries that might include boat fees or
+        pickup/car charges. The customer will be informed prior to delivery.</p>
+
+    <h3 class="font-bold py-4  ">3. Delivery Schedule</h3>
+    <p class="font-bold leading-relaxed  ">Delivery times are estimated. We will do our best to deliver your order
+        within the estimated time slot and
+        in case of any delays we will try to inform the customer as soon as practicable.<br>
+        Advanced notice for all deliveries will be appreciated. However, if anything is urgent, you can contact us
+        directly and we will try our best to fit the delivery as requested.</p>
+
+    <h3 class="font-bold py-4  ">4. Delivery Address</h3>
+    <p class="font-bold leading-relaxed  ">Please ensure you provide us with the correct delivery details so that we
+        can deliver in an efficient and
+        timely manner.<br>
+        For boat deliveries and resort deliveries, in cases where the boats or ferries depart early or refuse the
+        package, we will inform our customer and try to come to a solution together.<br>
+        We can also mention the customer details (or any other information) on the package. Please inform our
+        team and we will arrange it for you.</p>
+    <h3 class="font-bold py-4  ">5. Delivery Damages or Losses</h3>
+
+    <p class="font-bold leading-relaxed  ">We take every precaution to ensure your package is delivered to you in
+        good condition. However, in the
+        unlikely event that the package is damaged or lost during delivery, please notify us immediately via our
+        customer support channels.</p>
+    <h3 class="font-bold py-4  ">6. Returns & Refunds</h3>
+    <p class="font-bold leading-relaxed  ">
+        Phone: +960 7378882<br>
+        Email: im.tech.mv@gmail.com<br>
+        We will investigate the matter and offer a suitable solution.<br>
+        For all purchases we will allow Forty-Eight Hours for the customer to check for any manufacturer
+        defects. <br>On the unlikely event of such cases, we will address the issue as per company policies. <br>All
+        returned items are required to be in the packaging as provided during the time of purchase.</p>
+
+
+    <h3 class="font-bold py-4  ">7. Delivery Modifications</h3>
+    <p class="font-bold leading-relaxed   mb-10">
+        We reserve the right to modify or amend these delivery terms and conditions at any time. Please check
+        our page regularly for updates
+    </p >
+
+</section>
+
+    
+    <!--footer-->
+<footer class="bg-black text-white pt-10 pb-6 px-6 md:px-20 font-[Inter] ">
+    <div class="w-[90%] max-w-7xl mx-auto">
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+
+            <div>
+                <h4 class="text-lg font-bold mb-3 uppercase tracking-widest">Discover</h4>
+                <ul class="space-y-1 text-lg font-bold">
+                    <li><a href="./delivery.html" class="hover:text-[#1796A5]">Delivery Terms</a></li>
+                    <li><a href="./contact.html" class="hover:text-[#1796A5]">Contact Us</a></li>
+                    <li><a href="./howtoorder.html" class="hover:text-[#1796A5]">How to Place Order</a></li>
+                    <li><a href="./privacy.html" class="hover:text-[#1796A5]">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-3 uppercase tracking-widest">Continue Shopping</h4>
+                <ul class="space-y-1 text-lg font-bold">
+                    <li>Small Gadgets</li>
+                    <li>Gaming</li>
+                    <li>Smart Watch</li>
+                    <li>Headphones</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-0 uppercase tracking-widest">S.T. Tech</h4>
+                <div class="text-lg font-bold leading-snug space-y-1">
+                    <div>No.5, South Fairlands,</div>
+                    <div>Yercaud Main Road, Salem, Tamilnadu</div>
+                    <div class="pt-2">+91 90000 90101</div>
+                    <div>+91 92102 54879</div>
+                    <div>info@srtech.com</div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="border-white-500 mb-6">
+
+        <div class="flex flex-col items-center">
+            <div class="flex gap-5 mb-2 text-lg">
+                <a href="#" class="hover:text-[#1796A5]"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="hover:text-[#1796A5]"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="hover:text-[#1796A5]"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="hover:text-[#1796A5]"><i class="bi bi-youtube"></i></a>
+                <a href="#" class="hover:text-[#1796A5]"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="hover:text-[#1796A5]"><i class="bi bi-tiktok"></i></a>
+            </div>
+
+            <p class="text-[11px] font-bold uppercase tracking-widest">
+                S.T. TECH © 2020 All Rights Reserved
+            </p>
+        </div>
+    </div>
+</footer>
+    </div>
+</body>
+
+</html>
